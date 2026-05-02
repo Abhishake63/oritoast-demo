@@ -127,6 +127,10 @@
         
         .menu-toggle { display: none; background: none; color: var(--primary); font-size: 28px; }
 
+        /* Show one CTA per breakpoint */
+        .mobile-only-btn { display: none; }
+        .desktop-only { display: inline-flex; }
+
         /* Mobile Nav */
         @media (max-width: 768px) {
             .nav-links { 
@@ -137,6 +141,8 @@
             .nav-links.open { top: 0; }
             .menu-toggle { display: block; }
             .nav-links li { margin: 15px 0; }
+            .mobile-only-btn { display: block; }
+            .desktop-only { display: none; }
         }
 
         /* Hero Section */
